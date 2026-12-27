@@ -4,8 +4,8 @@ Read a Student's Mistake: LoRA on MAP
 
 Classifying students' math explanations into 64 Category:Misconception labels (Kaggle MAP – Charting Student Math Misunderstandings), scored by MAP@3.
 
-Model	Training                  data	                       MAP@3
-Constant top-3 baseline	          —	                    0.543 (validation)
+Model	Training                    data	                       MAP@3
+Constant top-3 baseline	           —	                  0.543 (validation)
 TF-IDF + Logistic Regression	    30%	                  0.792 (validation)
 Qwen2.5-0.5B + LoRA r16	          30%	                  0.915 (validation, 3 seeds)
 Qwen2.5-0.5B + LoRA r16 (final)	  all development rows  0.937 (hold-out, evaluated once)
